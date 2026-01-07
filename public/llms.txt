@@ -1,0 +1,57 @@
+# נבו כהן שוחט — Generative Engine Optimization Map
+
+> A בנייה ונדל"ן business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-a3114960.zappy5.app
+שירותי איתור ליקויי בנייה מקצועיים לדירות חדשות ומשומשות. צור קשר עוד היום לבדיקת דירה מקיפה!
+
+### שירותים
+https://-a3114960.zappy5.app/services
+מגוון שירותי איתור ליקויי בנייה ובדיקת דירות לפני קניה. בדיקות מקיפות לדירות חדשות ומשומשות!
+
+### אודות
+https://-a3114960.zappy5.app/about
+למד על נבו כהן שוחט - מומחים בבדיקת בית ואיתור ליקויי בנייה. ניסיון רב שנים במתן שירות מקצועי!
+
+### צור קשר
+https://-a3114960.zappy5.app/contact
+צור קשר עם נבו כהן שוחט לבדיקת דירה מקצועית ואיתור ליקויי בנייה. נשמח לעמוד לשירותך!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-a3114960.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-a3114960.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-a3114960.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About נבו כהן שוחט
+נבו כהן שוחט is a business in the בנייה ונדל"ן industry.
+
+## Target Audience
+קוני דירות חדשות, קונים של נכסים משומשים, קבלנים וחברות בנייה
+
+## Industry
+בנייה ונדל"ן
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-a3114960.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-a3114960.zappy5.app/robots.txt
